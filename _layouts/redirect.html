@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title }} · Prince Tomar</title>
+<meta name="description" content="{{ page.description }}">
+<meta http-equiv="refresh" content="0; url={{ page.target }}">
+<link rel="canonical" href="{{ page.target }}">
+<meta name="robots" content="noindex">
+<script>location.replace({{ page.target | jsonify }});</script>
+<style>body{font:16px/1.5 system-ui,sans-serif;margin:3rem auto;max-width:36rem;padding:0 1rem;color:#222}a{color:#0645ad}</style>
+</head>
+<body>
+<p>Opening <a href="{{ page.target }}">{{ page.title }}</a>&hellip;</p>
+<p>Source code: <a href="{{ page.repo }}">{{ page.repo | remove: "https://" }}</a></p>
+</body>
+</html>

@@ -1,0 +1,36 @@
+---
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prince Tomar</title>
+<meta name="description" content="Live demos and source code for my projects.">
+<style>
+body{font:16px/1.6 system-ui,sans-serif;margin:3rem auto;max-width:40rem;padding:0 1rem;color:#222}
+h1{font-size:1.6rem;margin-bottom:.2rem}
+a{color:#0645ad}
+li{margin:.6rem 0}
+.muted{color:#555}
+</style>
+</head>
+<body>
+<h1>Prince Tomar</h1>
+<p class="muted">B.Tech CSE (AI/ML) student. I build backend systems and applied AI.</p>
+<h2>Projects</h2>
+<ul>
+{% assign projects = site.pages | where: "layout", "redirect" | sort: "title" %}
+{% for p in projects %}
+<li><strong>{{ p.title }}</strong>: {{ p.description }}<br>
+<a href="{{ p.url | relative_url }}">Live demo</a> · <a href="{{ p.repo }}">Source</a></li>
+{% endfor %}
+</ul>
+<h2>Elsewhere</h2>
+<ul>
+<li><a href="https://github.com/PrinceTomar1">GitHub</a></li>
+<li><a href="https://www.linkedin.com/in/PrinceTomar1">LinkedIn</a></li>
+<li><a href="https://leetcode.com/u/PrinceTomar1/">LeetCode</a></li>
+</ul>
+</body>
+</html>
